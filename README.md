@@ -2,8 +2,7 @@
 
 <!-- Animated Typing Headline (falls back cleanly to static heading & alt text) -->
 <a href="https://github.com/ganesh2005-G">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Software+Developer+%7C+AI%2FML+Engineer+%7C+Python+Developer;B.E.+AI+%26+Data+Science+%7C+SAP+%26+OCI+GenAI+Certified;
-Building+Multi-Agent+Systems%2C+RAG+%26+Full-Stack+Applications" alt="Software Developer | AI/ML Engineer | Python Developer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=780&height=45&lines=Software+Developer+%7C+AI%2FML+Engineer+%7C+Python+Developer;B.E.+AI+%26+Data+Science+%7C+SAP+%26+OCI+GenAI+Certified;Building+Multi-Agent+Systems%2C+RAG+%26+Full-Stack+Applications" alt="Software Developer | AI/ML Engineer | Python Developer" />
 </a>
 
 # Hi, I'm G Ganesh (`@ganesh2005-G`)
