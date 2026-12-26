@@ -5,9 +5,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Software+Developer+%7C+AI%2FML+Engineer+%7C+Python+Developer;B.E.+AI+%26+Data+Science+%7C+SAP+%26+OCI+GenAI+Certified;Building+Multi-Agent+Systems%2C+RAG+%26+Full-Stack+Applications" alt="Software Developer | AI/ML Engineer | Python Developer" />
 </a>
 
-# Hi, I'm Ganesh (`@ganesh2005-G`)
+# Hi, I'm G Ganesh (`@ganesh2005-G`)
 
-### Software Developer | AI/ML Engineer | Python Developer
+### Aspiring Software Developer | AI/ML Engineer | Python Developer
 
 B.E. in **Artificial Intelligence & Data Science** student at **RNS Institute of Technology, Bangalore** (CGPA: `9.09/10.00`, pursuing Honors via **VTU**). Focused on building inspectable **Python backends**, **Generative AI & multi-agent workflows**, **RAG pipelines**, **data analytics**, and **computer vision** applications.
 
